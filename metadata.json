@@ -1,0 +1,8 @@
+{
+  "name": "AppBuilder AI - God Mode",
+  "description": "A futuristic AI-powered app generator with Live Video Call, Physics Lab, and high-end asset generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
